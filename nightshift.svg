@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 554 231">
+ <title>Nightshift</title>
+ <defs>
+  <linearGradient id="hot" x2="0" y2="1"><stop stop-color="#ff3156"/><stop offset="1" stop-color="#ff1544"/></linearGradient>
+  <linearGradient id="ice" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#e1e4f4"/></linearGradient>
+ </defs>
+ <g transform="translate(61 1) skewX(-14.5)">
+  <g fill="url(#ice)">
+   <path d="M0 110V0H41L79 63V0H112V110H72L33 48V110Z"/>
+   <path d="M120 110V0H156V110Z"/>
+   <path d="M164 110V21L185 0H275V28H201V82H241V68H218V45H276V110Z"/>
+   <path d="M284 0H321V40H361V0H398V110H361V69H321V110H284Z"/>
+   <path d="M405 0H493L486 29H464V110H427V29H405Z"/>
+  </g>
+  <g fill="url(#hot)" transform="translate(0 119)">
+   <path d="M0 110V82H72V68H0V21L21 0H107V28H36V41H108V89L87 110Z"/>
+   <path d="M116 0H153V40H193V0H230V110H193V69H153V110H116Z"/>
+   <path d="M238 110V0H275V110Z"/>
+   <path d="M283 110V0H381V29H320V44H373V71H320V110Z"/>
+   <path d="M388 0H494L487 29H455V110H418V29H388Z"/>
+  </g>
+ </g>
+</svg>
