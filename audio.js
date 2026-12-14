@@ -1,5 +1,5 @@
 'use strict';
-// Sixteenth-note sequencer. Every sound, including road noise, is synthesized locally.
+// The three original tracks and all driving effects are synthesized locally.
 class Radio {
   constructor(options) {
     this.options=options;
